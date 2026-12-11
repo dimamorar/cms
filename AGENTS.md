@@ -2,7 +2,7 @@
 
 Payload CMS 3, Next.js 16, React 19 and MongoDB. TypeScript source in `src/`. Canonical Payload/security rules: `docs/AGENTS.md`; read the relevant section before changes.
 
-Tasks for repository cleanup: Beads in `dimamorar/agents` (`/home/node/work/agents`, prefix `ag-`), task `ag-nyo.7`; this checkout has no separate Beads database.
+Project tasks: Beads in `dimamorar/agents` (`/home/node/work/agents`, prefix `ag-`); this checkout has no separate Beads database.
 
 ## Commands
 
