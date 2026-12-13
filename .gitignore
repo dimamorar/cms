@@ -19,3 +19,8 @@ node_modules/
 /playwright-report/
 /blob-report/
 /playwright/.cache/
+
+# Local environment variants; only sanitized examples belong in Git
+.env.*
+*.env.local
+!.env.example
